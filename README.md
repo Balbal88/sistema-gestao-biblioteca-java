@@ -26,11 +26,10 @@ Projeto feito em Java para praticar programação orientada a objetos e alguns c
 
 Abra o projeto em uma IDE como IntelliJ IDEA e execute o arquivo `Main.java`.
 
-O programa funciona pelo terminal.
 
 ## Objetivo
 
 Fiz esse projeto para praticar Java e entender melhor como organizar classes, objetos, listas e tratamento de exceções.
 
-Pretendo continuar melhorando o projeto conforme aprender novos conceitos.
+
 
